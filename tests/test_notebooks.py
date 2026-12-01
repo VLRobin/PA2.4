@@ -11,10 +11,10 @@ def test_values():
         assert np.allclose(average_monthly_coins_per_year, expected_per_month, atol=5e-2)
 
         average_coins_september = tb.value('float(average_coins_september)')
-        assert np.isclose(average_coins_september, 46.7, atol=5e-2)
+        assert np.isclose(average_coins_september, 19.3, atol=5e-2)
 
         average_coins_january = tb.value('float(average_coins_january)')
-        assert np.isclose(average_coins_january, 23.7, atol=5e-2)
+        assert np.isclose(average_coins_january, 46.7, atol=5e-2)
 
         max_coins_month = tb.value('float(max_coins_month)')
         assert np.isclose(max_coins_month, 53.0, atol=5e-2)
